@@ -5,12 +5,20 @@ An endless, procedurally generated space drifter with old-school vector graphics
 There is no map, no coordinates and no home planet. Space is made as you fly and forgotten once it's behind you.
 If you turn back to find something you passed, it's gone. Your home is your ship.
 
+**[Play DriftWarp free in your browser](https://msjmaps.github.io/DriftWarp/)**
+
+<p align="center">
+  <img src="driftwarp-fight.png" width="49%" alt="A fight in a rock field: a bone wyrm and two raiders close in">
+  <img src="driftwarp-leviathan.png" width="49%" alt="A leviathan attacks a raider hideout while its guns fire back">
+  <img src="driftwarp-strange-space.png" width="49%" alt="Strange space: a gravity well, glowing shapes and a capital ship">
+  <img src="driftwarp-trade.png" width="49%" alt="Docked at a station: selling cargo and rare earths">
+</p>
+
 Food, water, fuel and ammunition run out. Find more or die trying. You get three ships, old arcade style.
 
 ## Play
 
-Play it in your browser from this project's web page (the link under "About" on the GitHub page), or download
-it and open `index.html`. That's it: no install, no account. Your saved ship and high scores stay in the browser
+Play it in your browser at https://msjmaps.github.io/DriftWarp/, or download it and open `index.html`. That's it: no install, no account. Your saved ship and high scores stay in the browser
 you play in.
 
 Two players: plug in a controller (an Xbox one works) and press A on the title screen. Your new ship gets a tail
